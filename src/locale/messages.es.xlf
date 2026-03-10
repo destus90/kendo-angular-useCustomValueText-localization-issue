@@ -1,0 +1,1288 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="7493428362965307555" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ &apos;{buttonText} splitbutton&apos; }}"/></source>
+        <target>{buttonText} splitbutton</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-buttons/fesm2022/progress-kendo-angular-buttons.mjs</context>
+          <context context-type="linenumber">5146,5147</context>
+        </context-group>
+        <note priority="1" from="description">The text for the SplitButton aria-label</note>
+        <note priority="1" from="meaning">kendo.splitbutton.splitButtonLabel</note>
+      </trans-unit>
+      <trans-unit id="5590695852945551148" datatype="html">
+        <source>Toggle options</source>
+        <target>Toggle options</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-buttons/fesm2022/progress-kendo-angular-buttons.mjs</context>
+          <context context-type="linenumber">5148,5153</context>
+        </context-group>
+        <note priority="1" from="description">The text for the SplitButton toggle button aria-label</note>
+        <note priority="1" from="meaning">kendo.splitbutton.toggleButtonLabel</note>
+      </trans-unit>
+      <trans-unit id="7499923323865444383" datatype="html">
+        <source>Close</source>
+        <target>Close</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dialog/fesm2022/progress-kendo-angular-dialog.mjs</context>
+          <context context-type="linenumber">414,415</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dialog/fesm2022/progress-kendo-angular-dialog.mjs</context>
+          <context context-type="linenumber">1251,1252</context>
+        </context-group>
+        <note priority="1" from="description">The title of the close button</note>
+        <note priority="1" from="meaning">kendo.dialog.closeTitle</note>
+      </trans-unit>
+      <trans-unit id="2849207436137160812" datatype="html">
+        <source>Close</source>
+        <target>Close</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dialog/fesm2022/progress-kendo-angular-dialog.mjs</context>
+          <context context-type="linenumber">3566</context>
+        </context-group>
+        <note priority="1" from="description">The title of the close button</note>
+        <note priority="1" from="meaning">kendo.window.closeTitle</note>
+      </trans-unit>
+      <trans-unit id="3443120027481340803" datatype="html">
+        <source>Restore</source>
+        <target>Restore</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dialog/fesm2022/progress-kendo-angular-dialog.mjs</context>
+          <context context-type="linenumber">3568,3569</context>
+        </context-group>
+        <note priority="1" from="description">The title of the restore button</note>
+        <note priority="1" from="meaning">kendo.window.restoreTitle</note>
+      </trans-unit>
+      <trans-unit id="7793415109119115257" datatype="html">
+        <source>Maximize</source>
+        <target>Maximize</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dialog/fesm2022/progress-kendo-angular-dialog.mjs</context>
+          <context context-type="linenumber">3570,3572</context>
+        </context-group>
+        <note priority="1" from="description">The title of the maximize button</note>
+        <note priority="1" from="meaning">kendo.window.maximizeTitle</note>
+      </trans-unit>
+      <trans-unit id="7581084655285341827" datatype="html">
+        <source>Minimize</source>
+        <target>Minimize</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dialog/fesm2022/progress-kendo-angular-dialog.mjs</context>
+          <context context-type="linenumber">3573,3577</context>
+        </context-group>
+        <note priority="1" from="description">The title of the minimize button</note>
+        <note priority="1" from="meaning">kendo.window.minimizeTitle</note>
+      </trans-unit>
+      <trans-unit id="2690656529626907484" datatype="html">
+        <source>NO DATA FOUND</source>
+        <target>No se encontraron datos</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">4469,4472</context>
+        </context-group>
+        <note priority="1" from="description">The text displayed in the popup when there are no items</note>
+        <note priority="1" from="meaning">kendo.autocomplete.noDataText</note>
+      </trans-unit>
+      <trans-unit id="4821453594854847070" datatype="html">
+        <source>clear</source>
+        <target>limpiar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">4474</context>
+        </context-group>
+        <note priority="1" from="description">The title of the clear button</note>
+        <note priority="1" from="meaning">kendo.autocomplete.clearTitle</note>
+      </trans-unit>
+      <trans-unit id="712325068274183743" datatype="html">
+        <source>Options list</source>
+        <target>Lista de opciones</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">4475,4477</context>
+        </context-group>
+        <note priority="1" from="description">The label of the popup element that contains the list of options when its role is &apos;region&apos;</note>
+        <note priority="1" from="meaning">kendo.autocomplete.popupLabel</note>
+      </trans-unit>
+      <trans-unit id="2751256307687336804" datatype="html">
+        <source>Close</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">4479,4486</context>
+        </context-group>
+        <note priority="1" from="description">The title of the Close button of the ActionSheet that is rendered instead of the Popup when using small screen devices in adaptive mode</note>
+        <note priority="1" from="meaning">kendo.autocomplete.adaptiveCloseButtonTitle</note>
+      </trans-unit>
+      <trans-unit id="7708502966028483300" datatype="html">
+        <source>NO DATA FOUND</source>
+        <target>No se encontraron datos</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">6538,6541</context>
+        </context-group>
+        <note priority="1" from="description">The text displayed in the popup when there are no items</note>
+        <note priority="1" from="meaning">kendo.combobox.noDataText</note>
+      </trans-unit>
+      <trans-unit id="2025597431468961462" datatype="html">
+        <source>clear</source>
+        <target>limpiar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">6543</context>
+        </context-group>
+        <note priority="1" from="description">The title of the clear button</note>
+        <note priority="1" from="meaning">kendo.combobox.clearTitle</note>
+      </trans-unit>
+      <trans-unit id="2552188253943233918" datatype="html">
+        <source>Select</source>
+        <target>Seleccionar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">6546</context>
+        </context-group>
+        <note priority="1" from="description">The text set as aria-label on the select button</note>
+        <note priority="1" from="meaning">kendo.combobox.selectButtonText</note>
+      </trans-unit>
+      <trans-unit id="321350139758180320" datatype="html">
+        <source>Options list</source>
+        <target>Lista de opciones</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">6547,6549</context>
+        </context-group>
+        <note priority="1" from="description">The label of the popup element that contains the list of options when its role is &apos;region&apos;</note>
+        <note priority="1" from="meaning">kendo.combobox.popupLabel</note>
+      </trans-unit>
+      <trans-unit id="4142554698931256787" datatype="html">
+        <source>Close</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">6551,6558</context>
+        </context-group>
+        <note priority="1" from="description">The title of the Close button of the ActionSheet that is rendered instead of the Popup when using small screen devices in adaptive mode</note>
+        <note priority="1" from="meaning">kendo.combobox.adaptiveCloseButtonTitle</note>
+      </trans-unit>
+      <trans-unit id="8289552890585138350" datatype="html">
+        <source>NO DATA FOUND</source>
+        <target>No se encontraron datos</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">8565,8567</context>
+        </context-group>
+        <note priority="1" from="description">The text displayed in the popup when there are no items</note>
+        <note priority="1" from="meaning">kendo.dropdownlist.noDataText</note>
+      </trans-unit>
+      <trans-unit id="502653685822533375" datatype="html">
+        <source>Select</source>
+        <target>Seleccionar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">8570</context>
+        </context-group>
+        <note priority="1" from="description">The text set as aria-label on the select button</note>
+        <note priority="1" from="meaning">kendo.dropdownlist.selectButtonText</note>
+      </trans-unit>
+      <trans-unit id="8584464011051446595" datatype="html">
+        <source>Filter</source>
+        <target>Filtrar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">8573</context>
+        </context-group>
+        <note priority="1" from="description">The text set as aria-label on the filter input</note>
+        <note priority="1" from="meaning">kendo.dropdownlist.filterInputLabel</note>
+      </trans-unit>
+      <trans-unit id="9030948822717525885" datatype="html">
+        <source>Options list</source>
+        <target>Lista de opciones</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">8574,8576</context>
+        </context-group>
+        <note priority="1" from="description">The label of the popup element that contains the list of options when its role is &apos;region&apos;</note>
+        <note priority="1" from="meaning">kendo.dropdownlist.popupLabel</note>
+      </trans-unit>
+      <trans-unit id="556240542262904675" datatype="html">
+        <source>Close</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">8579,8582</context>
+        </context-group>
+        <note priority="1" from="description">The title of the Close button of the ActionSheet that is rendered instead of the Popup when using small screen devices in adaptive mode</note>
+        <note priority="1" from="meaning">kendo.dropdownlist.adaptiveCloseButtonTitle</note>
+      </trans-unit>
+      <trans-unit id="1450213984397806503" datatype="html">
+        <source>NO DATA FOUND</source>
+        <target>No se encontraron datos</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">11240,11243</context>
+        </context-group>
+        <note priority="1" from="description">The text displayed in the popup when there are no items</note>
+        <note priority="1" from="meaning">kendo.multiselect.noDataText</note>
+      </trans-unit>
+      <trans-unit id="4609022959269604009" datatype="html">
+        <source>clear</source>
+        <target>limpiar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">11245</context>
+        </context-group>
+        <note priority="1" from="description">The title of the clear button</note>
+        <note priority="1" from="meaning">kendo.multiselect.clearTitle</note>
+      </trans-unit>
+      <trans-unit id="5389475327241887714" datatype="html">
+        <source>Options list</source>
+        <target>Lista de opciones</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">11246,11248</context>
+        </context-group>
+        <note priority="1" from="description">The label of the popup element that contains the list of options when its role is &apos;region&apos;</note>
+        <note priority="1" from="meaning">kendo.multiselect.popupLabel</note>
+      </trans-unit>
+      <trans-unit id="2754211517825870456" datatype="html">
+        <source>Close</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">11251,11252</context>
+        </context-group>
+        <note priority="1" from="description">The title of the Close button of the ActionSheet that is rendered instead of the Popup when using small screen devices in adaptive mode.</note>
+        <note priority="1" from="meaning">kendo.multiselect.adaptiveCloseButtonTitle</note>
+      </trans-unit>
+      <trans-unit id="2841843596196548164" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ &apos;Use &amp;quot;{customValue}&amp;quot;&apos; }}"/></source>
+        <target>Use "{customValue}"</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">11252,11254</context>
+        </context-group>
+        <note priority="1" from="description">The text displayed when the user types a custom value that is not in the list of options.</note>
+        <note priority="1" from="meaning">kendo.multiselect.useCustomValueText</note>
+      </trans-unit>
+      <trans-unit id="3227251500690942605" datatype="html">
+        <source>NO DATA FOUND</source>
+        <target>No se encontraron datos</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">12286,12288</context>
+        </context-group>
+        <note priority="1" from="description">The text displayed in the popup when there are no items</note>
+        <note priority="1" from="meaning">kendo.multicolumncombobox.noDataText</note>
+      </trans-unit>
+      <trans-unit id="326603149056291198" datatype="html">
+        <source>clear</source>
+        <target>limpiar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">12289</context>
+        </context-group>
+        <note priority="1" from="description">The title of the clear button</note>
+        <note priority="1" from="meaning">kendo.multicolumncombobox.clearTitle</note>
+      </trans-unit>
+      <trans-unit id="6944052344165215322" datatype="html">
+        <source>Select</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">12291,12292</context>
+        </context-group>
+        <note priority="1" from="description">The title of the select button</note>
+        <note priority="1" from="meaning">kendo.multicolumncombobox.selectButtonText</note>
+      </trans-unit>
+      <trans-unit id="8647635113917242700" datatype="html">
+        <source>Options list</source>
+        <target>Lista de opciones</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">12295,12296</context>
+        </context-group>
+        <note priority="1" from="description">The label of the popup element that contains the list of options
+                when its role is &apos;region&apos;</note>
+        <note priority="1" from="meaning">kendo.multicolumncombobox.popupLabel</note>
+      </trans-unit>
+      <trans-unit id="7258725961071007999" datatype="html">
+        <source>Close</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">12298,12305</context>
+        </context-group>
+        <note priority="1" from="description">The title of the Close button of the ActionSheet that is rendered instead of the Popup when using small screen devices in adaptive mode</note>
+        <note priority="1" from="meaning">kendo.multicolumncombobox.adaptiveCloseButtonTitle</note>
+      </trans-unit>
+      <trans-unit id="8377764809518564323" datatype="html">
+        <source>NO DATA FOUND</source>
+        <target>No se encontraron datos</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">14223,14226</context>
+        </context-group>
+        <note priority="1" from="description">The text displayed in the popup when there are no items</note>
+        <note priority="1" from="meaning">kendo.dropdowntree.noDataText</note>
+      </trans-unit>
+      <trans-unit id="5091538317194981642" datatype="html">
+        <source>clear</source>
+        <target>limpiar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">14228</context>
+        </context-group>
+        <note priority="1" from="description">The title of the clear button</note>
+        <note priority="1" from="meaning">kendo.dropdowntree.clearTitle</note>
+      </trans-unit>
+      <trans-unit id="7607456189720144875" datatype="html">
+        <source>Select</source>
+        <target>Seleccionar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">14231</context>
+        </context-group>
+        <note priority="1" from="description">The text set as aria-label on the select button</note>
+        <note priority="1" from="meaning">kendo.dropdowntree.selectButtonText</note>
+      </trans-unit>
+      <trans-unit id="407719383271626438" datatype="html">
+        <source>Filter</source>
+        <target>Filtrar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">14234</context>
+        </context-group>
+        <note priority="1" from="description">The text set as aria-label on the filter input</note>
+        <note priority="1" from="meaning">kendo.dropdowntree.filterInputLabel</note>
+      </trans-unit>
+      <trans-unit id="5669868822622904748" datatype="html">
+        <source>Options list</source>
+        <target>Lista de opciones</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">14235,14237</context>
+        </context-group>
+        <note priority="1" from="description">The label of the popup element that contains the list of options when its role is &apos;region&apos;</note>
+        <note priority="1" from="meaning">kendo.dropdowntree.popupLabel</note>
+      </trans-unit>
+      <trans-unit id="185759744796272232" datatype="html">
+        <source>Close</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">14240,14242</context>
+        </context-group>
+        <note priority="1" from="description">The title of the Close button of the ActionSheet that is rendered instead of the Popup when using small screen devices in adaptive mode</note>
+        <note priority="1" from="meaning">kendo.dropdowntree.adaptiveCloseButtonTitle</note>
+      </trans-unit>
+      <trans-unit id="8141790304731848087" datatype="html">
+        <source>Filter</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">14242,14246</context>
+        </context-group>
+        <note priority="1" from="description">The text for the input&apos;s placeholder when filtering is enabled</note>
+        <note priority="1" from="meaning">kendo.dropdowntree.filterInputPlaceholder</note>
+      </trans-unit>
+      <trans-unit id="5589893825114548617" datatype="html">
+        <source>NO DATA FOUND</source>
+        <target>No se encontraron datos</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">16912,16915</context>
+        </context-group>
+        <note priority="1" from="description">The text displayed in the popup when there are no items</note>
+        <note priority="1" from="meaning">kendo.multiselecttree.noDataText</note>
+      </trans-unit>
+      <trans-unit id="7268188619735862842" datatype="html">
+        <source>clear</source>
+        <target>limpiar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">16917</context>
+        </context-group>
+        <note priority="1" from="description">The title of the clear button</note>
+        <note priority="1" from="meaning">kendo.multiselecttree.clearTitle</note>
+      </trans-unit>
+      <trans-unit id="4511060501589211517" datatype="html">
+        <source>Check all</source>
+        <target>Seleccionar todo</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">16918,16920</context>
+        </context-group>
+        <note priority="1" from="description">The text displayed for the check-all checkbox</note>
+        <note priority="1" from="meaning">kendo.multiselecttree.checkAllText</note>
+      </trans-unit>
+      <trans-unit id="7674696365730251037" datatype="html">
+        <source>Filter</source>
+        <target>Filtrar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">16923</context>
+        </context-group>
+        <note priority="1" from="description">The text set as aria-label on the filter input</note>
+        <note priority="1" from="meaning">kendo.multiselecttree.filterInputLabel</note>
+      </trans-unit>
+      <trans-unit id="227012431630286224" datatype="html">
+        <source>Options list</source>
+        <target>Lista de opciones</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">16924,16926</context>
+        </context-group>
+        <note priority="1" from="description">The label of the popup element that contains the list of options when its role is &apos;region&apos;</note>
+        <note priority="1" from="meaning">kendo.multiselecttree.popupLabel</note>
+      </trans-unit>
+      <trans-unit id="188351733542080722" datatype="html">
+        <source>Close</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">16929,16931</context>
+        </context-group>
+        <note priority="1" from="description">The title of the Close button of the ActionSheet that is rendered instead of the Popup when using small screen devices in adaptive mode</note>
+        <note priority="1" from="meaning">kendo.multiselecttree.adaptiveCloseButtonTitle</note>
+      </trans-unit>
+      <trans-unit id="4679061155177474576" datatype="html">
+        <source>Filter</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-dropdowns/fesm2022/progress-kendo-angular-dropdowns.mjs</context>
+          <context context-type="linenumber">16931,16936</context>
+        </context-group>
+        <note priority="1" from="description">The text for the input&apos;s placeholder when filtering is enabled</note>
+        <note priority="1" from="meaning">kendo.multiselecttree.filterInputPlaceholder</note>
+      </trans-unit>
+      <trans-unit id="8302125540024939132" datatype="html">
+        <source>increment</source>
+        <target>Incrementar valor</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">1557,1558</context>
+        </context-group>
+        <note priority="1" from="description">The title of the **Increase** button of the Slider.</note>
+        <note priority="1" from="meaning">kendo.slider.increment</note>
+      </trans-unit>
+      <trans-unit id="652458644240352212" datatype="html">
+        <source>decrement</source>
+        <target>Disminuir valor</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">1559,1560</context>
+        </context-group>
+        <note priority="1" from="description">The title of the **Decrease** button of the Slider.</note>
+        <note priority="1" from="meaning">kendo.slider.decrement</note>
+      </trans-unit>
+      <trans-unit id="9117416417579607469" datatype="html">
+        <source>Drag</source>
+        <target>Drag</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">1562,1565</context>
+        </context-group>
+        <note priority="1" from="description">The title of the drag handle of the Slider.</note>
+        <note priority="1" from="meaning">kendo.slider.dragHandle</note>
+      </trans-unit>
+      <trans-unit id="1512034289801794423" datatype="html">
+        <source>Drag</source>
+        <target>Drag</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">2297</context>
+        </context-group>
+        <note priority="1" from="description">The title of the **Start** drag handle of the Slider.</note>
+        <note priority="1" from="meaning">kendo.rangeslider.dragHandleStart</note>
+      </trans-unit>
+      <trans-unit id="6915505327582510906" datatype="html">
+        <source>Drag</source>
+        <target>Drag</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">2299,2304</context>
+        </context-group>
+        <note priority="1" from="description">The title of the **End** drag handle of the Slider.</note>
+        <note priority="1" from="meaning">kendo.rangeslider.dragHandleEnd</note>
+      </trans-unit>
+      <trans-unit id="818154782831456441" datatype="html">
+        <source>ON</source>
+        <target>On</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">2949</context>
+        </context-group>
+        <note priority="1" from="description">The **On** label of the Switch.</note>
+        <note priority="1" from="meaning">kendo.switch.on</note>
+      </trans-unit>
+      <trans-unit id="759820891948194060" datatype="html">
+        <source>OFF</source>
+        <target>Off</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">2951,2955</context>
+        </context-group>
+        <note priority="1" from="description">The **Off** label of the Switch.</note>
+        <note priority="1" from="meaning">kendo.switch.off</note>
+      </trans-unit>
+      <trans-unit id="4467784268438010275" datatype="html">
+        <source>Increase value</source>
+        <target>Incrementar valor</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">4833,4834</context>
+        </context-group>
+        <note priority="1" from="description">The title for the **Increment** button in the NumericTextBox</note>
+        <note priority="1" from="meaning">kendo.numerictextbox.increment</note>
+      </trans-unit>
+      <trans-unit id="3960022057994897997" datatype="html">
+        <source>Decrease value</source>
+        <target>Disminuir valor</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">4835,4840</context>
+        </context-group>
+        <note priority="1" from="description">The title for the **Decrement** button in the NumericTextBox</note>
+        <note priority="1" from="meaning">kendo.numerictextbox.decrement</note>
+      </trans-unit>
+      <trans-unit id="2651889799249671820" datatype="html">
+        <source>Clear</source>
+        <target>Borrar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">8186,8189</context>
+        </context-group>
+        <note priority="1" from="description">The title for the **Clear** button in the TextBox.</note>
+        <note priority="1" from="meaning">kendo.textbox.clear</note>
+      </trans-unit>
+      <trans-unit id="3796155240301823948" datatype="html">
+        <source>Colorgradient no color chosen</source>
+        <target>Colorgradient no color chosen</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10142,10143</context>
+        </context-group>
+        <note priority="1" from="description">The aria-label applied to the ColorGradient component when the value is empty.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.colorGradientNoColor</note>
+      </trans-unit>
+      <trans-unit id="8537406358423916512" datatype="html">
+        <source>Choose color</source>
+        <target>Choose color</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10144,10146</context>
+        </context-group>
+        <note priority="1" from="description">The title for the gradient color drag handle chooser.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.colorGradientHandle</note>
+      </trans-unit>
+      <trans-unit id="7605097752673642325" datatype="html">
+        <source>Clear value</source>
+        <target>Clear value</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10146,10147</context>
+        </context-group>
+        <note priority="1" from="description">The title for the clear button.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.clearButton</note>
+      </trans-unit>
+      <trans-unit id="8568799441668530127" datatype="html">
+        <source>Set hue</source>
+        <target>Set hue</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10149</context>
+        </context-group>
+        <note priority="1" from="description">The title for the hue slider handle.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.hueSliderHandle</note>
+      </trans-unit>
+      <trans-unit id="2665102430468067218" datatype="html">
+        <source>Set opacity</source>
+        <target>Set opacity</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10150,10151</context>
+        </context-group>
+        <note priority="1" from="description">The title for the opacity slider handle.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.opacitySliderHandle</note>
+      </trans-unit>
+      <trans-unit id="200461871469242251" datatype="html">
+        <source>Pass</source>
+        <target>Pass</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10153</context>
+        </context-group>
+        <note priority="1" from="description">The pass message for the contrast tool.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.passContrast</note>
+      </trans-unit>
+      <trans-unit id="2780397365913372676" datatype="html">
+        <source>Fail</source>
+        <target>Fail</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10155</context>
+        </context-group>
+        <note priority="1" from="description">The fail message for the contrast tool.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.failContrast</note>
+      </trans-unit>
+      <trans-unit id="713630549826115578" datatype="html">
+        <source>Contrast ratio</source>
+        <target>Contrast ratio</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10156,10157</context>
+        </context-group>
+        <note priority="1" from="description">The contrast ratio message for the contrast tool.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.contrastRatio</note>
+      </trans-unit>
+      <trans-unit id="4435805267169453054" datatype="html">
+        <source>Change color format</source>
+        <target>Change color format</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10158,10159</context>
+        </context-group>
+        <note priority="1" from="description">The message for the input format toggle button.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.formatButton</note>
+      </trans-unit>
+      <trans-unit id="2335095180949457422" datatype="html">
+        <source>Red channel</source>
+        <target>Red channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10160,10161</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the red color channel.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.redChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="1923431025719152796" datatype="html">
+        <source>Green channel</source>
+        <target>Green channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10162,10163</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the green color channel.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.greenChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="2860285261094806140" datatype="html">
+        <source>Blue channel</source>
+        <target>Blue channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10164,10165</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the blue color channel.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.blueChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="3430704895668212956" datatype="html">
+        <source>Alpha channel</source>
+        <target>Alpha channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10166,10168</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the alpha color channel.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.alphaChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="3969503446505782379" datatype="html">
+        <source>R</source>
+        <target>Red channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10169</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the red color channel.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.redChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="2455816279759851897" datatype="html">
+        <source>G</source>
+        <target>Green</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10171</context>
+        </context-group>
+        <note priority="1" from="description">The placeholder for the green color input.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.greenInputPlaceholder</note>
+      </trans-unit>
+      <trans-unit id="4804918347365883934" datatype="html">
+        <source>B</source>
+        <target>Blue</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10173</context>
+        </context-group>
+        <note priority="1" from="description">The placeholder for the blue color input.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.blueInputPlaceholder</note>
+      </trans-unit>
+      <trans-unit id="8831046967411824735" datatype="html">
+        <source>HEX</source>
+        <target>HEX Color</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">10175,10177</context>
+        </context-group>
+        <note priority="1" from="description">The placeholder for the HEX color input.</note>
+        <note priority="1" from="meaning">kendo.colorgradient.hexInputPlaceholder</note>
+      </trans-unit>
+      <trans-unit id="4885193165402402447" datatype="html">
+        <source>Colorpalette no color chosen</source>
+        <target>Colorpalette no color chosen</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">11195,11199</context>
+        </context-group>
+        <note priority="1" from="description">The aria-label applied to the ColorPalette component when the value is empty.</note>
+        <note priority="1" from="meaning">kendo.colorpalette.colorPaletteNoColor</note>
+      </trans-unit>
+      <trans-unit id="5587373573749332242" datatype="html">
+        <source>Flatcolorpicker no color chosen</source>
+        <target>Flatcolorpicker no color chosen</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12354,12355</context>
+        </context-group>
+        <note priority="1" from="description">The aria-label applied to the FlatColorPicker component when the value is empty.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.flatColorPickerNoColor</note>
+      </trans-unit>
+      <trans-unit id="6087544506182000157" datatype="html">
+        <source>Colorgradient no color chosen</source>
+        <target>Colorgradient no color chosen</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12356,12357</context>
+        </context-group>
+        <note priority="1" from="description">The aria-label applied to the ColorGradient component when the value is empty.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.colorGradientNoColor</note>
+      </trans-unit>
+      <trans-unit id="5441368432797392985" datatype="html">
+        <source>Colorpalette no color chosen</source>
+        <target>Colorpalette no color chosen</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12358,12359</context>
+        </context-group>
+        <note priority="1" from="description">The aria-label applied to the ColorPalette component when the value is empty.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.colorPaletteNoColor</note>
+      </trans-unit>
+      <trans-unit id="908566823276809035" datatype="html">
+        <source>Choose color</source>
+        <target>Choose color</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12360,12362</context>
+        </context-group>
+        <note priority="1" from="description">The title for the gradient color drag handle chooser.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.colorGradientHandle</note>
+      </trans-unit>
+      <trans-unit id="657623164139733574" datatype="html">
+        <source>Clear value</source>
+        <target>Clear value</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12362,12363</context>
+        </context-group>
+        <note priority="1" from="description">The title for the clear button.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.clearButton</note>
+      </trans-unit>
+      <trans-unit id="2871570350756645741" datatype="html">
+        <source>Set hue</source>
+        <target>Set hue</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12365</context>
+        </context-group>
+        <note priority="1" from="description">The title for the hue slider handle.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.hueSliderHandle</note>
+      </trans-unit>
+      <trans-unit id="2815381853083847348" datatype="html">
+        <source>Set opacity</source>
+        <target>Set opacity</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12366,12367</context>
+        </context-group>
+        <note priority="1" from="description">The title for the opacity slider handle.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.opacitySliderHandle</note>
+      </trans-unit>
+      <trans-unit id="4111165279880035613" datatype="html">
+        <source>Contrast ratio</source>
+        <target>Contrast ratio</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12368,12369</context>
+        </context-group>
+        <note priority="1" from="description">The contrast ratio message for the contrast tool.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.contrastRatio</note>
+      </trans-unit>
+      <trans-unit id="7520629536331583555" datatype="html">
+        <source>Color preview</source>
+        <target>Color preview</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12370,12371</context>
+        </context-group>
+        <note priority="1" from="description">The message for the color preview pane.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.previewColor</note>
+      </trans-unit>
+      <trans-unit id="5917429966250498596" datatype="html">
+        <source>Revert selection</source>
+        <target>Revert selection</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12372,12373</context>
+        </context-group>
+        <note priority="1" from="description">The message for the selected color pane.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.revertSelection</note>
+      </trans-unit>
+      <trans-unit id="2063234049296472476" datatype="html">
+        <source>Gradient view</source>
+        <target>Gradient view</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12374,12375</context>
+        </context-group>
+        <note priority="1" from="description">The message for the gradient view button.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.gradientView</note>
+      </trans-unit>
+      <trans-unit id="2108885670379641868" datatype="html">
+        <source>Palette view</source>
+        <target>Palette view</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12376,12377</context>
+        </context-group>
+        <note priority="1" from="description">The message for the palette view button.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.paletteView</note>
+      </trans-unit>
+      <trans-unit id="4457740703438950411" datatype="html">
+        <source>Change color format</source>
+        <target>Change color format</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12378,12379</context>
+        </context-group>
+        <note priority="1" from="description">The message for the input format toggle button.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.formatButton</note>
+      </trans-unit>
+      <trans-unit id="5677376399033528514" datatype="html">
+        <source>Apply</source>
+        <target>Apply</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12381</context>
+        </context-group>
+        <note priority="1" from="description">The message for the Apply action button.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.applyButton</note>
+      </trans-unit>
+      <trans-unit id="8448158590311818541" datatype="html">
+        <source>Cancel</source>
+        <target>Cancel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12383</context>
+        </context-group>
+        <note priority="1" from="description">The message for the Cancel action button.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.cancelButton</note>
+      </trans-unit>
+      <trans-unit id="4388000905807370689" datatype="html">
+        <source>Red channel</source>
+        <target>Red channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12384,12385</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the red color channel.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.redChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="568855408824889714" datatype="html">
+        <source>Green channel</source>
+        <target>Green channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12386,12387</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the green color channel.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.greenChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="2559118073245907714" datatype="html">
+        <source>Blue channel</source>
+        <target>Blue channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12388,12389</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the blue color channel.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.blueChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="3340789360496881661" datatype="html">
+        <source>Alpha channel</source>
+        <target>Alpha channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12390,12392</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the alpha color channel.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.alphaChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="6022409171363695646" datatype="html">
+        <source>R</source>
+        <target>Red channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12393</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the red color channel.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.redChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="7275121688976072750" datatype="html">
+        <source>G</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12395</context>
+        </context-group>
+        <note priority="1" from="description">The placeholder for the green color input.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.greenInputPlaceholder</note>
+      </trans-unit>
+      <trans-unit id="2464885045046684342" datatype="html">
+        <source>B</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12397</context>
+        </context-group>
+        <note priority="1" from="description">The placeholder for the blue color input.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.blueInputPlaceholder</note>
+      </trans-unit>
+      <trans-unit id="6054945224444572942" datatype="html">
+        <source>HEX</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">12399,12401</context>
+        </context-group>
+        <note priority="1" from="description">The placeholder for the HEX color input.</note>
+        <note priority="1" from="meaning">kendo.flatcolorpicker.hexInputPlaceholder</note>
+      </trans-unit>
+      <trans-unit id="1340294849455907833" datatype="html">
+        <source>Colorpicker no color chosen</source>
+        <target>Colorpicker no color chosen</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13834,13835</context>
+        </context-group>
+        <note priority="1" from="description">The aria-label applied to the ColorPicker component when the value is empty.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.colorPickerNoColor</note>
+      </trans-unit>
+      <trans-unit id="8623881855258235902" datatype="html">
+        <source>Flatcolorpicker no color chosen</source>
+        <target>Flatcolorpicker no color chosen</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13836,13837</context>
+        </context-group>
+        <note priority="1" from="description">The aria-label applied to the FlatColorPicker component when the value is empty.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.flatColorPickerNoColor</note>
+      </trans-unit>
+      <trans-unit id="6221387158064831532" datatype="html">
+        <source>Colorgradient no color chosen</source>
+        <target>Colorgradient no color chosen</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13838,13839</context>
+        </context-group>
+        <note priority="1" from="description">The aria-label applied to the ColorGradient component when the value is empty.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.colorGradientNoColor</note>
+      </trans-unit>
+      <trans-unit id="5352972813211368132" datatype="html">
+        <source>Colorpalette no color chosen</source>
+        <target>Colorpalette no color chosen</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13840,13841</context>
+        </context-group>
+        <note priority="1" from="description">The aria-label applied to the ColorPalette component when the value is empty.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.colorPaletteNoColor</note>
+      </trans-unit>
+      <trans-unit id="8067778471922495440" datatype="html">
+        <source>Choose color</source>
+        <target>Choose color</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13842,13844</context>
+        </context-group>
+        <note priority="1" from="description">The title for the gradient color drag handle chooser.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.colorGradientHandle</note>
+      </trans-unit>
+      <trans-unit id="935472034136733879" datatype="html">
+        <source>Clear value</source>
+        <target>Clear value</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13844,13845</context>
+        </context-group>
+        <note priority="1" from="description">The title for the clear button.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.clearButton</note>
+      </trans-unit>
+      <trans-unit id="1739045502529621844" datatype="html">
+        <source>Set hue</source>
+        <target>Set hue</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13847</context>
+        </context-group>
+        <note priority="1" from="description">The title for the hue slider handle.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.hueSliderHandle</note>
+      </trans-unit>
+      <trans-unit id="1818720388700598438" datatype="html">
+        <source>Set opacity</source>
+        <target>Set opacity</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13848,13849</context>
+        </context-group>
+        <note priority="1" from="description">The title for the opacity slider handle.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.opacitySliderHandle</note>
+      </trans-unit>
+      <trans-unit id="8969373292032928669" datatype="html">
+        <source>Contrast ratio</source>
+        <target>Contrast ratio</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13850,13851</context>
+        </context-group>
+        <note priority="1" from="description">The contrast ratio message for the contrast tool.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.contrastRatio</note>
+      </trans-unit>
+      <trans-unit id="8406287813424834207" datatype="html">
+        <source>Color preview</source>
+        <target>Color preview</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13852,13853</context>
+        </context-group>
+        <note priority="1" from="description">The message for the color preview pane.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.previewColor</note>
+      </trans-unit>
+      <trans-unit id="1125923622405755722" datatype="html">
+        <source>Revert selection</source>
+        <target>Revert selection</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13854,13855</context>
+        </context-group>
+        <note priority="1" from="description">The message for the selected color pane.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.revertSelection</note>
+      </trans-unit>
+      <trans-unit id="1444507009750003894" datatype="html">
+        <source>Gradient view</source>
+        <target>Gradient view</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13856,13857</context>
+        </context-group>
+        <note priority="1" from="description">The message for the gradient view button.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.gradientView</note>
+      </trans-unit>
+      <trans-unit id="8652010593499539657" datatype="html">
+        <source>Palette view</source>
+        <target>Palette view</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13858,13859</context>
+        </context-group>
+        <note priority="1" from="description">The message for the palette view button.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.paletteView</note>
+      </trans-unit>
+      <trans-unit id="881261150447277777" datatype="html">
+        <source>Change color format</source>
+        <target>Change color format</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13860,13861</context>
+        </context-group>
+        <note priority="1" from="description">The message for the input format toggle button.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.formatButton</note>
+      </trans-unit>
+      <trans-unit id="4840607412933012087" datatype="html">
+        <source>Apply</source>
+        <target>Apply</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13863</context>
+        </context-group>
+        <note priority="1" from="description">The message for the Apply action button.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.applyButton</note>
+      </trans-unit>
+      <trans-unit id="7096794076383355871" datatype="html">
+        <source>Cancel</source>
+        <target>Cancel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13865</context>
+        </context-group>
+        <note priority="1" from="description">The message for the Cancel action button.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.cancelButton</note>
+      </trans-unit>
+      <trans-unit id="8217146340038112583" datatype="html">
+        <source>Close</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13867,13869</context>
+        </context-group>
+        <note priority="1" from="description">The title of the Close button of the ActionSheet that is rendered instead of the Popup when using small screen devices in adaptive mode.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.adaptiveCloseButtonTitle</note>
+      </trans-unit>
+      <trans-unit id="1461683135245713706" datatype="html">
+        <source>Choose Color</source>
+        <target>Choose Color</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13868,13869</context>
+        </context-group>
+        <note priority="1" from="description">The title for the ActionSheet when in adaptive mode.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.adaptiveTitle</note>
+      </trans-unit>
+      <trans-unit id="3980954618621065187" datatype="html">
+        <source>Red channel</source>
+        <target>Red channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13870,13871</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the red color channel.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.redChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="7760301477930231435" datatype="html">
+        <source>Green channel</source>
+        <target>Green channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13872,13873</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the green color channel.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.greenChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="8223605027893111023" datatype="html">
+        <source>Blue channel</source>
+        <target>Blue channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13874,13875</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the blue color channel.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.blueChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="8311254497317920173" datatype="html">
+        <source>Alpha channel</source>
+        <target>Alpha channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13876,13878</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the alpha color channel.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.alphaChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="5615362884177390144" datatype="html">
+        <source>R</source>
+        <target>Red channel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13879</context>
+        </context-group>
+        <note priority="1" from="description">The label of the NumericTextBox representing the red color channel.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.redChannelLabel</note>
+      </trans-unit>
+      <trans-unit id="5124608207680385382" datatype="html">
+        <source>G</source>
+        <target>Green</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13881</context>
+        </context-group>
+        <note priority="1" from="description">The placeholder for the green color input.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.greenInputPlaceholder</note>
+      </trans-unit>
+      <trans-unit id="7918547358935768492" datatype="html">
+        <source>B</source>
+        <target>Blue</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13883</context>
+        </context-group>
+        <note priority="1" from="description">The placeholder for the blue color input.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.blueInputPlaceholder</note>
+      </trans-unit>
+      <trans-unit id="7346632131473573750" datatype="html">
+        <source>HEX</source>
+        <target>HEX Color</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13885</context>
+        </context-group>
+        <note priority="1" from="description">The placeholder for the HEX color input.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.hexInputPlaceholder</note>
+      </trans-unit>
+      <trans-unit id="4188738831406625715" datatype="html">
+        <source>Select color</source>
+        <target>Select color</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">13886,13890</context>
+        </context-group>
+        <note priority="1" from="description">The text set as aria-label on the toggle button.</note>
+        <note priority="1" from="meaning">kendo.colorpicker.toggleButtonLabel</note>
+      </trans-unit>
+      <trans-unit id="4211677918992175565" datatype="html">
+        <source>Clear</source>
+        <target>Clear</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">16842</context>
+        </context-group>
+        <note priority="1" from="description">The message for the Clear button.</note>
+        <note priority="1" from="meaning">kendo.signature.clear</note>
+      </trans-unit>
+      <trans-unit id="8532284205033184367" datatype="html">
+        <source>Maximize</source>
+        <target>Maximize</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">16843,16844</context>
+        </context-group>
+        <note priority="1" from="description">The message for the Maximize button.</note>
+        <note priority="1" from="meaning">kendo.signature.maximize</note>
+      </trans-unit>
+      <trans-unit id="449608192462153812" datatype="html">
+        <source>Minimize</source>
+        <target>Minimize</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">16845,16846</context>
+        </context-group>
+        <note priority="1" from="description">The message for the Minimize button.</note>
+        <note priority="1" from="meaning">kendo.signature.minimize</note>
+      </trans-unit>
+      <trans-unit id="7489429973258726970" datatype="html">
+        <source>Signature canvas</source>
+        <target>Signature canvas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">16847,16852</context>
+        </context-group>
+        <note priority="1" from="description">The message for the Canvas element aria-label.</note>
+        <note priority="1" from="meaning">kendo.signature.canvasLabel</note>
+      </trans-unit>
+      <trans-unit id="2574527919448072107" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ &apos;Input {currentInput} of {totalInputs}, current value {value}&apos; }}"/></source>
+        <target>Input {currentInput} of {totalInputs}, current value {value}</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-inputs/fesm2022/progress-kendo-angular-inputs.mjs</context>
+          <context context-type="linenumber">19094,19095</context>
+        </context-group>
+        <note priority="1" from="description">The value of the aria-label attribute of the input fields.</note>
+        <note priority="1" from="meaning">kendo.otpinput.ariaLabel</note>
+      </trans-unit>
+      <trans-unit id="1286749804636170741" datatype="html">
+        <source>Load more...</source>
+        <target>Load more...</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">node_modules/@progress/kendo-angular-treeview/fesm2022/progress-kendo-angular-treeview.mjs</context>
+          <context context-type="linenumber">2797,2801</context>
+        </context-group>
+        <note priority="1" from="description">The title of the Load More button</note>
+        <note priority="1" from="meaning">kendo.treeview.loadMore</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
